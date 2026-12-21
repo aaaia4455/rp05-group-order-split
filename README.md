@@ -22,10 +22,4 @@ Checks if a shared student order has 2 to 6 people and at least 100 SAR, splits 
 
 ## Team
 
-- Abdulrahman Altaleb (@aaaia4455) - Product Owner
-
-- Abdulrahman Altaleb (@aaaia4455) - Software Developer
-
-- Abdulrahman Altaleb (@aaaia4455) - QA Tester
-
-- Abdulrahman Altaleb (@aaaia4455) - QA Engineer
+Abdulrahman Altaleb (@aaaia4455) - Individual project (Product Owner, Software Developer, QA Tester, QA Engineer).

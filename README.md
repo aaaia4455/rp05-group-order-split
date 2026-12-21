@@ -12,6 +12,16 @@ Group Order Split checks whether a shared online-store order between 2 and 6 fri
 
 3. Check `order_status(total_sar)` whenever a member pulls out to see whether the order stays `"ready"` (100 SAR or more) or switches to `"on_hold"` (below 100 SAR).
 
+
+## Running the tests
+
+Install `pytest` and run the test suite from the repository root:
+
+```bash
+pip install pytest
+pytest -v
+```
+
 ## How to add a change
 
 1. Open an issue describing the task or bug, then create a new branch from `main` named after the task and your name (for example, `fix-order-status-abdulrahman`).

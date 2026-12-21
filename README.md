@@ -30,6 +30,14 @@ pytest -v
 
 3. Address all review comments (`Must fix`, `Suggestion`, `Question`), verify `pytest` passes, and merge into `main` only after review.
 
+## Project structure
+
+- `rules.py` — Business rules for group order creation, delivery fee splitting, and hold status.
+
+- `test_rules.py` — Automated `pytest` suite containing `LIMIT_CASES` (`TC1`–`TC2`) and `SPECIAL_CASES` (`TC3`–`TC4`).
+
+- `.github/pull_request_template.md` — Pull request checklist used for every change to `main`.
+
 ## Team
 
 - **Abdulrahman Altaleb (`@aaaia4455`)** — Product Owner (Problem statement, requirements, user stories, README)
